@@ -2,7 +2,7 @@
 
 # TLT TG Aggregator Manager
 
-[English](README_ENG.md) · [Русский](README_RU.md) · [English (PDF)](README_ENG.PDF) · [Русский (PDF)](README.PDF)
+[English](README_ENG.MD) · [Русский](README_RU.md) · [English (PDF)](README_ENG.PDF) · [Русский (PDF)](README.PDF)
 
 Сервис подключает аккаунты и ботов к Telegram. Веб-приложение через HTTP получает диалоги и отправляет сообщения, а внешний агрегатор получает события через вебхук.
 
