@@ -2,7 +2,7 @@
 
 # TLT TG Aggregator Manager
 
-[English](README_ENG.MD) · [Русский](README_RU.md) · [English (PDF)](README_ENG.PDF) · [Русский (PDF)](README.PDF)
+[English](README.md) · [Русский](README_RU.md) · [English (PDF)](README.pdf) · [Русский (PDF)](README_RU.pdf)
 
 The service connects user accounts and bots to Telegram. A web application uses the HTTP API to retrieve dialogs and send messages. An external aggregator receives Telegram events through a webhook.
 
